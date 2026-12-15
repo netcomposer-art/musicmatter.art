@@ -1,0 +1,19 @@
+musicmatter.art
+Copyright (C) 2026 Peter Semmelhack
+
+musicmatter.art is the first sound Supplier for NetComposer / TRIKI
+(netcomposer.art). What is licensed how:
+
+- Code: index.html and tools/ are free software under the GNU Affero
+  General Public License, version 3 or (at your option) any later version
+  (LICENSE).
+- Our sounds: sounds/ (takes and the fullchords set, credited to Petrus)
+  and midi/ are under CC BY-SA 4.0 (LICENSE-content), the catalog's
+  default_license in netcomposer.json. Each sound's *.nc.json manifest
+  states its own license and credit, and wins where it differs.
+- Library: library/ holds one-shots from the Versilian Community Sample
+  Library (VCSL, github.com/sgossner/VCSL), CC0 1.0. Each manifest in
+  library/manifests/ records the source URL, commit and checksum.
+
+The names TRIKI, NetComposer and musicmatter are not licensed by any of
+the above.
